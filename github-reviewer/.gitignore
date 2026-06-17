@@ -1,0 +1,10 @@
+.env
+node_modules/
+tmp/
+
+# Keep sample output reports, but ignore ad hoc generated reports.
+output/*
+!output/test-report.md
+!output/pdf/
+output/pdf/*
+!output/pdf/test-report.pdf
