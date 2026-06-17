@@ -1,6 +1,7 @@
 import { defineConfig } from "drizzle-kit";
+import "dotenv/config";
 
-const connectionString = process.env.DATABASE_URL
+const connectionString = process.env.DATABASE_URL as string;
 
 export default defineConfig({
   schema: "./src/db/schema.ts",
